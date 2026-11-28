@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-11-28",
+    "image": "art/2026-11-28.png",
+    "title": "The Coronation of the Virgin",
+    "artist": "Niccolò di Buonaccorso",
+    "date": "ca. 1380",
+    "source": "https://www.metmuseum.org/art/collection/search/458961",
+    "caption": "Niccolò di Buonaccorso — The Coronation of the Virgin (ca. 1380)",
+    "palette": [
+      "1e1f1d",
+      "473e2c",
+      "6a4b2d",
+      "974a23",
+      "8c6433",
+      "b06423",
+      "af8642",
+      "ccae7a"
+    ],
+    "palette_file": "palettes/2026-11-28"
+  },
+  {
     "day": "2026-11-27",
     "image": "art/2026-11-27.png",
     "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895)",
