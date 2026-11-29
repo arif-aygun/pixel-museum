@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-11-29",
+    "image": "art/2026-11-29.png",
+    "title": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+    "artist": "Vincent van Gogh",
+    "date": "1887",
+    "source": "https://www.metmuseum.org/art/collection/search/436532",
+    "caption": "Vincent van Gogh — Self-Portrait with a Straw Hat (obverse: The Potato Peeler) (1887)",
+    "palette": [
+      "6c5642",
+      "82776e",
+      "b07e50",
+      "af9376",
+      "b9974d",
+      "a9a295",
+      "d5ae39",
+      "d6b37b"
+    ],
+    "palette_file": "palettes/2026-11-29"
+  },
+  {
     "day": "2026-11-28",
     "image": "art/2026-11-28.png",
     "title": "The Coronation of the Virgin",
