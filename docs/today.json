@@ -1,19 +1,19 @@
 {
-  "title": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
-  "artist": "Vincent van Gogh",
-  "date": "1887",
-  "source": "https://www.metmuseum.org/art/collection/search/436532",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-11-29.png",
-  "caption": "Vincent van Gogh — Self-Portrait with a Straw Hat (obverse: The Potato Peeler) (1887)",
+  "title": "The Feast of Herod and the Beheading of the Baptist",
+  "artist": "Giovanni Baronzio",
+  "date": "ca. 1330–35",
+  "source": "https://www.metmuseum.org/art/collection/search/459045",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-11-30.png",
+  "caption": "Giovanni Baronzio — The Feast of Herod and the Beheading of the Baptist (ca. 1330–35)",
   "palette": [
-    "6c5642",
-    "82776e",
-    "b07e50",
-    "af9376",
-    "b9974d",
-    "a9a295",
-    "d5ae39",
-    "d6b37b"
+    "3f3428",
+    "6d4b2f",
+    "9c5929",
+    "85673d",
+    "a0763c",
+    "9a8357",
+    "b9853f",
+    "bc9a60"
   ],
-  "palette_file": "palettes/2026-11-29"
+  "palette_file": "palettes/2026-11-30"
 }
