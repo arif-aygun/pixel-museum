@@ -1,19 +1,19 @@
 {
-  "title": "Buddha Amoghasiddhi with Eight Bodhisattvas",
-  "artist": "Unknown",
-  "date": "ca. 1200–50",
-  "source": "https://www.metmuseum.org/art/collection/search/37966",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-01.png",
-  "caption": "Unknown — Buddha Amoghasiddhi with Eight Bodhisattvas (ca. 1200–50)",
+  "title": "Madame Roulin and Her Baby",
+  "artist": "Vincent van Gogh",
+  "date": "1888",
+  "source": "https://www.metmuseum.org/art/collection/search/459123",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-03.png",
+  "caption": "Vincent van Gogh — Madame Roulin and Her Baby (1888)",
   "palette": [
-    "272019",
-    "5d412a",
-    "664f2b",
-    "78502b",
-    "8a4d2f",
-    "9d4225",
-    "ab6527",
-    "9d6e36"
+    "564619",
+    "38611c",
+    "8d731a",
+    "ba920e",
+    "bb9f6d",
+    "a3ac84",
+    "d8ad08",
+    "d8d7bd"
   ],
-  "palette_file": "palettes/2026-12-01"
+  "palette_file": "palettes/2026-12-03"
 }
