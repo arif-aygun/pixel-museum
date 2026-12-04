@@ -1,19 +1,19 @@
 {
-  "title": "Madame Roulin and Her Baby",
-  "artist": "Vincent van Gogh",
-  "date": "1888",
-  "source": "https://www.metmuseum.org/art/collection/search/459123",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-03.png",
-  "caption": "Vincent van Gogh — Madame Roulin and Her Baby (1888)",
+  "title": "Captain George K. H. Coussmaker (1759–1801)",
+  "artist": "Sir Joshua Reynolds",
+  "date": "1782",
+  "source": "https://www.metmuseum.org/art/collection/search/437447",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-04.png",
+  "caption": "Sir Joshua Reynolds — Captain George K. H. Coussmaker (1759–1801) (1782)",
   "palette": [
-    "564619",
-    "38611c",
-    "8d731a",
-    "ba920e",
-    "bb9f6d",
-    "a3ac84",
-    "d8ad08",
-    "d8d7bd"
+    "1d1813",
+    "321e14",
+    "2d271c",
+    "572014",
+    "493e30",
+    "746243",
+    "767365",
+    "ac9b7e"
   ],
-  "palette_file": "palettes/2026-12-03"
+  "palette_file": "palettes/2026-12-04"
 }
