@@ -1,19 +1,19 @@
 {
-  "title": "Captain George K. H. Coussmaker (1759–1801)",
-  "artist": "Sir Joshua Reynolds",
-  "date": "1782",
-  "source": "https://www.metmuseum.org/art/collection/search/437447",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-04.png",
-  "caption": "Sir Joshua Reynolds — Captain George K. H. Coussmaker (1759–1801) (1782)",
+  "title": "The Toilette of Venus",
+  "artist": "François Boucher",
+  "date": "1751",
+  "source": "https://www.metmuseum.org/art/collection/search/435739",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-05.png",
+  "caption": "François Boucher — The Toilette of Venus (1751)",
   "palette": [
-    "1d1813",
-    "321e14",
-    "2d271c",
-    "572014",
-    "493e30",
-    "746243",
-    "767365",
-    "ac9b7e"
+    "2d3e39",
+    "524537",
+    "43564d",
+    "726247",
+    "547069",
+    "7c7a6f",
+    "a28d79",
+    "c7bdac"
   ],
-  "palette_file": "palettes/2026-12-04"
+  "palette_file": "palettes/2026-12-05"
 }
