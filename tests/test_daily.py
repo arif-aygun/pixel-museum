@@ -1,6 +1,8 @@
+import datetime as dt
 import os
 import sys
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from PIL import Image
@@ -32,6 +34,54 @@ class Geometry(unittest.TestCase):
         out = pm.pixelate(noisy)
         art_colors = {c for _, c in out.getcolors(1 << 16)} - set(pm.FRAME_RINGS)
         self.assertLessEqual(len(art_colors), pm.COLORS)
+
+
+class SeenIds(unittest.TestCase):
+    def test_parses_ids_and_ignores_today(self):
+        entries = [
+            {"day": "2026-12-05", "source": "https://www.metmuseum.org/art/collection/search/111"},
+            {"day": "2026-12-04", "source": "https://www.metmuseum.org/art/collection/search/222/"},
+            {"day": "2026-12-03", "source": ""},
+            {"day": "2026-12-02"},
+            {"day": "2026-12-01", "source": "https://example.org/not-a-number"},
+        ]
+        self.assertEqual(pm.seen_object_ids(entries, today=dt.date(2026, 12, 5)), {222})
+
+
+class PickArtwork(unittest.TestCase):
+    def _fake(self, ids_by_offset):
+        def search(offset, limit):
+            if limit == 1 and offset == 0 and "total" not in self._done:
+                self._done.add("total")
+                return {"total": len(ids_by_offset)}
+            return {"objectIDs": [ids_by_offset[offset % len(ids_by_offset)]]}
+
+        def get_json(url):
+            oid = int(url.rsplit("/", 1)[1])
+            return {"objectID": oid, "isPublicDomain": True, "primaryImageSmall": "x",
+                    "classification": "Paintings"}
+        return search, get_json
+
+    def setUp(self):
+        self._done = set()
+
+    def test_skips_seen_objects(self):
+        search, get_json = self._fake(list(range(1000, 1050)))
+        day = dt.date(2026, 12, 5)
+        with mock.patch.object(pm, "search", search), mock.patch.object(pm, "get_json", get_json):
+            first = pm.pick_artwork(day)["objectID"]
+            self._done.clear()
+            second = pm.pick_artwork(day, exclude={first})["objectID"]
+        self.assertNotEqual(first, second)
+
+    def test_deterministic_for_same_day(self):
+        search, get_json = self._fake(list(range(1000, 1050)))
+        day = dt.date(2026, 12, 5)
+        with mock.patch.object(pm, "search", search), mock.patch.object(pm, "get_json", get_json):
+            a = pm.pick_artwork(day, exclude={1001})["objectID"]
+            self._done.clear()
+            b = pm.pick_artwork(day, exclude={1001})["objectID"]
+        self.assertEqual(a, b)
 
 
 if __name__ == "__main__":

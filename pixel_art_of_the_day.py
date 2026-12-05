@@ -64,20 +64,40 @@ def search(offset: int, limit: int) -> dict:
     # v1/search 2026-10-01'de kaldırıldı; v1.1 sayfalı: {"total": N, "objectIDs": [...]}
     return get_json(f"{SEARCH}?hasImages=true&isHighlight=true&q=painting&offset={offset}&limit={limit}")
 
-def pick_artwork(day: dt.date):
+def pick_artwork(day: dt.date, exclude: frozenset[int] | set[int] = frozenset()):
+    """Tarihten türetilen sırayla aday dener; exclude'daki (daha önce gösterilmiş) eserleri atlar."""
     total = search(0, 1).get("total") or 0
     if not total:
         raise RuntimeError("Met araması boş döndü")
     seed = int(hashlib.sha256(day.isoformat().encode()).hexdigest(), 16)
     for k in range(40):  # uygun olanı bulana kadar dene
         ids = search((seed + k * 7919) % total, 1).get("objectIDs") or []
-        if not ids:
+        if not ids or ids[0] in exclude:
             continue
         obj = get_json(f"{MET}/objects/{ids[0]}")
         is_painting = "painting" in (obj.get("classification") or "").lower()
         if obj.get("isPublicDomain") and obj.get("primaryImageSmall") and is_painting:
             return obj
     raise RuntimeError("Uygun eser bulunamadı")
+
+def seen_object_ids(entries: list[dict], today: dt.date) -> set[int]:
+    """Arşivdeki önceki günlerin Met obje ID'leri (bugünün kaydı hariç: aynı gün tekrar
+    çalışınca yine aynı eser seçilsin)."""
+    ids = set()
+    for e in entries:
+        if e.get("day") == today.isoformat():
+            continue
+        tail = (e.get("source") or "").rstrip("/").rsplit("/", 1)[-1]
+        if tail.isdigit():
+            ids.add(int(tail))
+    return ids
+
+def load_archive() -> list[dict]:
+    try:
+        with open(f"{OUT}/archive.json", encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return []
 
 def main():
     ap = argparse.ArgumentParser()
@@ -91,7 +111,7 @@ def main():
         meta = {"title": os.path.basename(a.local), "artist": "local", "date": ""}
         src = Image.open(a.local)
     else:
-        obj = pick_artwork(day)
+        obj = pick_artwork(day, exclude=seen_object_ids(load_archive(), day))
         meta = {"title": obj["title"], "artist": obj.get("artistDisplayName") or "Unknown",
                 "date": obj.get("objectDate", ""), "source": obj.get("objectURL", "")}
         src = Image.open(io.BytesIO(http_get(obj["primaryImageSmall"], timeout=30).content))
@@ -116,11 +136,7 @@ def write_palette(small: Image.Image, day: dt.date, caption: str) -> dict:
 
 def update_archive(day: dt.date, fname: str, meta: dict) -> None:
     path = f"{OUT}/archive.json"
-    try:
-        with open(path, encoding="utf-8") as f:
-            entries = json.load(f)
-    except FileNotFoundError:
-        entries = []
+    entries = load_archive()
     keys = ("title", "artist", "date", "source", "caption", "palette", "palette_file")
     entry = {"day": day.isoformat(), "image": fname, **{k: meta.get(k, "") for k in keys}}
     write_json(path, pal.upsert_archive(entries, entry, key="day"))
