@@ -2,7 +2,7 @@
 
 Every morning, Pixel Museum picks a public-domain painting from the
 [Metropolitan Museum of Art](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access),
-turns it into 64×64 pixel art with a gold museum frame, and publishes it to GitHub Pages.
+turns it into 88×88 pixel art with a gold museum frame, and publishes it to GitHub Pages.
 It also pulls an 8-colour palette out of the painting that you can download for your own
 pixel art, and keeps every day in an archive.
 If you want, a small optional script can also show the painting on your Discord profile.
@@ -22,9 +22,10 @@ rpc/pixel_museum_rpc.py        optional: Discord Rich Presence, runs on your own
 ```
 
 1. The workflow searches the Met collection API for highlighted paintings. It hashes the date
-   to choose one, so every date always maps to the same painting.
-2. The image is center-cropped, downsampled to 56×56, reduced to a 16-colour palette without
-   dithering, framed, and scaled up 8× to 512×512.
+   to choose one, so re-running on the same day gives the same painting. Paintings already in
+   the archive are skipped, so nothing is shown twice.
+2. The image is center-cropped, downsampled to 88×88, reduced to 24 colours without
+   dithering, given a 4-pixel gold frame (96×96 in total), and scaled up 6× to 576×576.
 3. The PNG goes to `docs/art/YYYY-MM-DD.png`, and the metadata (title, artist, date, link)
    goes to `docs/today.json`.
 4. The palette is saved to `docs/palettes/YYYY-MM-DD` in three formats, and the day is added
@@ -43,7 +44,7 @@ Each palette has 8 colours, sorted from dark to light, and comes in three format
 | `.gpl` | GIMP, Aseprite, Krita |
 | `.png` | 8×1 image, one pixel per colour (Aseprite, Lospec, any editor) |
 
-How the colours are chosen: the 56×56 image is converted to CIELAB, where distance roughly
+How the colours are chosen: the 88×88 image is converted to CIELAB, where distance roughly
 matches how different two colours look. K-means splits it into 16 clusters, which are then
 merged down to 8 by Ward cost, so similar and small clusters merge first and a small but
 distinct accent, like a red sleeve, survives. Each colour is a real pixel from the painting,
