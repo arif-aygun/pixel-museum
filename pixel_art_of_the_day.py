@@ -13,17 +13,21 @@ import palette as pal
 
 MET = "https://collectionapi.metmuseum.org/public/collection/v1"
 SEARCH = "https://collectionapi.metmuseum.org/public/collection/v1.1/search"
-GRID = 64          # pixel art çözünürlüğü (64x64 "gerçek" piksel)
-COLORS = 16        # palet boyutu
-SCALE = 8          # çıktı büyütme (64*8 = 512px)
+ART = 88           # çerçeve içi pixel art çözünürlüğü (88x88 "gerçek" piksel)
+COLORS = 24        # pixel art'ın renk sayısı (indirilebilir palet ayrı: 8 renk)
+# altın çerçeve, dıştan içe halka renkleri; kalınlığı = halka sayısı
+FRAME_RINGS = [(92, 60, 20), (200, 150, 50), (245, 210, 110), (160, 110, 35)]
+FRAME = len(FRAME_RINGS)
+GRID = ART + 2 * FRAME   # 96
+SCALE = 6          # çıktı büyütme (96*6 = 576px, tam sayı = keskin pikseller)
 OUT = "docs"
 
 def downsample(img: Image.Image) -> Image.Image:
-    """Ortadan kare kırpıp çerçeve içi boyuta (56x56) küçültür."""
+    """Ortadan kare kırpıp çerçeve içi boyuta (ART x ART) küçültür."""
     img = img.convert("RGB")
     w, h = img.size; s = min(w, h)
     img = img.crop(((w - s) // 2, (h - s) // 2, (w + s) // 2, (h + s) // 2))
-    return img.resize((GRID - 8, GRID - 8), Image.BOX)           # alan ortalaması = temiz pikseller
+    return img.resize((ART, ART), Image.BOX)           # alan ortalaması = temiz pikseller
 
 def pixelate(small: Image.Image) -> Image.Image:
     small = small.quantize(colors=COLORS, method=Image.Quantize.MEDIANCUT,
@@ -32,18 +36,17 @@ def pixelate(small: Image.Image) -> Image.Image:
     return framed.resize((GRID * SCALE, GRID * SCALE), Image.NEAREST)
 
 def add_frame(art: Image.Image) -> Image.Image:
-    """4px'lik pixel altın müze çerçevesi."""
-    gold = [(92, 60, 20), (200, 150, 50), (245, 210, 110), (160, 110, 35)]
-    canvas = Image.new("RGB", (GRID, GRID), gold[0])
+    """FRAME piksel kalınlığında pixel altın müze çerçevesi."""
+    canvas = Image.new("RGB", (GRID, GRID), FRAME_RINGS[0])
     px = canvas.load()
-    for i, col in enumerate(gold):
+    for i, col in enumerate(FRAME_RINGS):
         for x in range(i, GRID - i):
             for y in (i, GRID - 1 - i):
                 px[x, y] = col
         for y in range(i, GRID - i):
             for x in (i, GRID - 1 - i):
                 px[x, y] = col
-    canvas.paste(art, (4, 4))
+    canvas.paste(art, (FRAME, FRAME))
     return canvas
 
 UA = {"User-Agent": "pixel-museum (+https://github.com)"}
