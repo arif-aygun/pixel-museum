@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-06",
+    "image": "art/2026-12-06.png",
+    "title": "Queen Henrietta Maria",
+    "artist": "Anthony van Dyck",
+    "date": "1636",
+    "source": "https://www.metmuseum.org/art/collection/search/438112",
+    "caption": "Anthony van Dyck — Queen Henrietta Maria (1636)",
+    "palette": [
+      "0c0704",
+      "2a190d",
+      "352313",
+      "4c2c0f",
+      "554937",
+      "6f4718",
+      "84745d",
+      "a29478"
+    ],
+    "palette_file": "palettes/2026-12-06"
+  },
+  {
     "day": "2026-12-05",
     "image": "art/2026-12-05.png",
     "title": "The Toilette of Venus",

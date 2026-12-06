@@ -1,19 +1,19 @@
 {
-  "title": "The Toilette of Venus",
-  "artist": "François Boucher",
-  "date": "1751",
-  "source": "https://www.metmuseum.org/art/collection/search/435739",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-05.png",
-  "caption": "François Boucher — The Toilette of Venus (1751)",
+  "title": "Queen Henrietta Maria",
+  "artist": "Anthony van Dyck",
+  "date": "1636",
+  "source": "https://www.metmuseum.org/art/collection/search/438112",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-06.png",
+  "caption": "Anthony van Dyck — Queen Henrietta Maria (1636)",
   "palette": [
-    "313c36",
-    "4e4032",
-    "42544a",
-    "70604d",
-    "597269",
-    "a8803c",
-    "a3907d",
-    "c6bcaa"
+    "0c0704",
+    "2a190d",
+    "352313",
+    "4c2c0f",
+    "554937",
+    "6f4718",
+    "84745d",
+    "a29478"
   ],
-  "palette_file": "palettes/2026-12-05"
+  "palette_file": "palettes/2026-12-06"
 }
