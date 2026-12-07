@@ -1,19 +1,19 @@
 {
-  "title": "Queen Henrietta Maria",
-  "artist": "Anthony van Dyck",
-  "date": "1636",
-  "source": "https://www.metmuseum.org/art/collection/search/438112",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-06.png",
-  "caption": "Anthony van Dyck — Queen Henrietta Maria (1636)",
+  "title": "Mahadevi, the Great Goddess",
+  "artist": "Unknown",
+  "date": "ca. 1725",
+  "source": "https://www.metmuseum.org/art/collection/search/38039",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-07.png",
+  "caption": "Unknown — Mahadevi, the Great Goddess (ca. 1725)",
   "palette": [
-    "0c0704",
-    "2a190d",
-    "352313",
-    "4c2c0f",
-    "554937",
-    "6f4718",
-    "84745d",
-    "a29478"
+    "1f1f1c",
+    "474131",
+    "715f36",
+    "736952",
+    "958565",
+    "a58557",
+    "c7aa7d",
+    "e4d8cd"
   ],
-  "palette_file": "palettes/2026-12-06"
+  "palette_file": "palettes/2026-12-07"
 }

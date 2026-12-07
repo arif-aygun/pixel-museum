@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-07",
+    "image": "art/2026-12-07.png",
+    "title": "Mahadevi, the Great Goddess",
+    "artist": "Unknown",
+    "date": "ca. 1725",
+    "source": "https://www.metmuseum.org/art/collection/search/38039",
+    "caption": "Unknown — Mahadevi, the Great Goddess (ca. 1725)",
+    "palette": [
+      "1f1f1c",
+      "474131",
+      "715f36",
+      "736952",
+      "958565",
+      "a58557",
+      "c7aa7d",
+      "e4d8cd"
+    ],
+    "palette_file": "palettes/2026-12-07"
+  },
+  {
     "day": "2026-12-06",
     "image": "art/2026-12-06.png",
     "title": "Queen Henrietta Maria",
