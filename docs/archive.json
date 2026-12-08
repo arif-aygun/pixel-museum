@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-08",
+    "image": "art/2026-12-08.png",
+    "title": "Erasmus of Rotterdam",
+    "artist": "Hans Holbein the Younger",
+    "date": "ca. 1532",
+    "source": "https://www.metmuseum.org/art/collection/search/459080",
+    "caption": "Hans Holbein the Younger — Erasmus of Rotterdam (ca. 1532)",
+    "palette": [
+      "161615",
+      "1d1c19",
+      "372c22",
+      "492c1d",
+      "153e3e",
+      "674931",
+      "6f6b5b",
+      "8a6348"
+    ],
+    "palette_file": "palettes/2026-12-08"
+  },
+  {
     "day": "2026-12-07",
     "image": "art/2026-12-07.png",
     "title": "Mahadevi, the Great Goddess",
