@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-09",
+    "image": "art/2026-12-09.png",
+    "title": "Chakrasamvara Mandala",
+    "artist": "Unknown",
+    "date": "ca. 1100",
+    "source": "https://www.metmuseum.org/art/collection/search/38021",
+    "caption": "Unknown — Chakrasamvara Mandala (ca. 1100)",
+    "palette": [
+      "070503",
+      "433b33",
+      "594334",
+      "6e4334",
+      "884935",
+      "6d583d",
+      "916441",
+      "a7743d"
+    ],
+    "palette_file": "palettes/2026-12-09"
+  },
+  {
     "day": "2026-12-08",
     "image": "art/2026-12-08.png",
     "title": "Erasmus of Rotterdam",
