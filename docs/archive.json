@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-10",
+    "image": "art/2026-12-10.png",
+    "title": "Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)",
+    "artist": "Elisabeth Louise Vigée Le Brun",
+    "date": "1789",
+    "source": "https://www.metmuseum.org/art/collection/search/437900",
+    "caption": "Elisabeth Louise Vigée Le Brun — Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848) (1789)",
+    "palette": [
+      "0a0f0b",
+      "251f17",
+      "403d34",
+      "593a16",
+      "716e60",
+      "bf906f",
+      "9f9c8a",
+      "cbc8b7"
+    ],
+    "palette_file": "palettes/2026-12-10"
+  },
+  {
     "day": "2026-12-09",
     "image": "art/2026-12-09.png",
     "title": "Chakrasamvara Mandala",

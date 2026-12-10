@@ -1,19 +1,19 @@
 {
-  "title": "Chakrasamvara Mandala",
-  "artist": "Unknown",
-  "date": "ca. 1100",
-  "source": "https://www.metmuseum.org/art/collection/search/38021",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-09.png",
-  "caption": "Unknown — Chakrasamvara Mandala (ca. 1100)",
+  "title": "Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)",
+  "artist": "Elisabeth Louise Vigée Le Brun",
+  "date": "1789",
+  "source": "https://www.metmuseum.org/art/collection/search/437900",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-10.png",
+  "caption": "Elisabeth Louise Vigée Le Brun — Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848) (1789)",
   "palette": [
-    "070503",
-    "433b33",
-    "594334",
-    "6e4334",
-    "884935",
-    "6d583d",
-    "916441",
-    "a7743d"
+    "0a0f0b",
+    "251f17",
+    "403d34",
+    "593a16",
+    "716e60",
+    "bf906f",
+    "9f9c8a",
+    "cbc8b7"
   ],
-  "palette_file": "palettes/2026-12-09"
+  "palette_file": "palettes/2026-12-10"
 }
