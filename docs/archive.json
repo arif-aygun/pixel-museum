@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-11",
+    "image": "art/2026-12-11.png",
+    "title": "Portrait of Shakyashribhadra with His Life Episodes and Lineage",
+    "artist": "Unknown",
+    "date": "early to mid-14th century",
+    "source": "https://www.metmuseum.org/art/collection/search/854907",
+    "caption": "Unknown — Portrait of Shakyashribhadra with His Life Episodes and Lineage (early to mid-14th century)",
+    "palette": [
+      "493e34",
+      "624834",
+      "89432f",
+      "7b4e35",
+      "9d3928",
+      "995e37",
+      "a68054",
+      "ebe7df"
+    ],
+    "palette_file": "palettes/2026-12-11"
+  },
+  {
     "day": "2026-12-10",
     "image": "art/2026-12-10.png",
     "title": "Comtesse de la Châtre (Marie Charlotte Louise Perrette Aglaé Bontemps, 1762–1848)",
