@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-12",
+    "image": "art/2026-12-12.png",
+    "title": "Portrait of Monsieur Aublet",
+    "artist": "Guillaume Voiriot",
+    "date": "ca. 1782",
+    "source": "https://www.metmuseum.org/art/collection/search/505722",
+    "caption": "Guillaume Voiriot — Portrait of Monsieur Aublet (ca. 1782)",
+    "palette": [
+      "000000",
+      "151614",
+      "25221c",
+      "1a261d",
+      "3b3a2a",
+      "4e3721",
+      "643022",
+      "6d6245"
+    ],
+    "palette_file": "palettes/2026-12-12"
+  },
+  {
     "day": "2026-12-11",
     "image": "art/2026-12-11.png",
     "title": "Portrait of Shakyashribhadra with His Life Episodes and Lineage",

@@ -1,19 +1,19 @@
 {
-  "title": "Portrait of Shakyashribhadra with His Life Episodes and Lineage",
-  "artist": "Unknown",
-  "date": "early to mid-14th century",
-  "source": "https://www.metmuseum.org/art/collection/search/854907",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-11.png",
-  "caption": "Unknown — Portrait of Shakyashribhadra with His Life Episodes and Lineage (early to mid-14th century)",
+  "title": "Portrait of Monsieur Aublet",
+  "artist": "Guillaume Voiriot",
+  "date": "ca. 1782",
+  "source": "https://www.metmuseum.org/art/collection/search/505722",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-12.png",
+  "caption": "Guillaume Voiriot — Portrait of Monsieur Aublet (ca. 1782)",
   "palette": [
-    "493e34",
-    "624834",
-    "89432f",
-    "7b4e35",
-    "9d3928",
-    "995e37",
-    "a68054",
-    "ebe7df"
+    "000000",
+    "151614",
+    "25221c",
+    "1a261d",
+    "3b3a2a",
+    "4e3721",
+    "643022",
+    "6d6245"
   ],
-  "palette_file": "palettes/2026-12-11"
+  "palette_file": "palettes/2026-12-12"
 }
