@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-13",
+    "image": "art/2026-12-13.png",
+    "title": "Virgil's Tomb by Moonlight, with Silius Italicus Declaiming",
+    "artist": "Joseph Wright (Wright of Derby)",
+    "date": "1779",
+    "source": "https://www.metmuseum.org/art/collection/search/441769",
+    "caption": "Joseph Wright (Wright of Derby) — Virgil's Tomb by Moonlight, with Silius Italicus Declaiming (1779)",
+    "palette": [
+      "130d07",
+      "241910",
+      "37261a",
+      "592e1c",
+      "615040",
+      "85705c",
+      "a48a71",
+      "baa38a"
+    ],
+    "palette_file": "palettes/2026-12-13"
+  },
+  {
     "day": "2026-12-12",
     "image": "art/2026-12-12.png",
     "title": "Portrait of Monsieur Aublet",

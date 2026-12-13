@@ -1,19 +1,19 @@
 {
-  "title": "Portrait of Monsieur Aublet",
-  "artist": "Guillaume Voiriot",
-  "date": "ca. 1782",
-  "source": "https://www.metmuseum.org/art/collection/search/505722",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-12.png",
-  "caption": "Guillaume Voiriot — Portrait of Monsieur Aublet (ca. 1782)",
+  "title": "Virgil's Tomb by Moonlight, with Silius Italicus Declaiming",
+  "artist": "Joseph Wright (Wright of Derby)",
+  "date": "1779",
+  "source": "https://www.metmuseum.org/art/collection/search/441769",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-13.png",
+  "caption": "Joseph Wright (Wright of Derby) — Virgil's Tomb by Moonlight, with Silius Italicus Declaiming (1779)",
   "palette": [
-    "000000",
-    "151614",
-    "25221c",
-    "1a261d",
-    "3b3a2a",
-    "4e3721",
-    "643022",
-    "6d6245"
+    "130d07",
+    "241910",
+    "37261a",
+    "592e1c",
+    "615040",
+    "85705c",
+    "a48a71",
+    "baa38a"
   ],
-  "palette_file": "palettes/2026-12-12"
+  "palette_file": "palettes/2026-12-13"
 }
