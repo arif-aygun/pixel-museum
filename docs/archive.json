@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-14",
+    "image": "art/2026-12-14.png",
+    "title": "The Shepherd's Song",
+    "artist": "Pierre Puvis de Chavannes",
+    "date": "1891",
+    "source": "https://www.metmuseum.org/art/collection/search/437344",
+    "caption": "Pierre Puvis de Chavannes — The Shepherd's Song (1891)",
+    "palette": [
+      "151411",
+      "4e534b",
+      "7a6c5b",
+      "6b7474",
+      "637c94",
+      "81888e",
+      "8f8779",
+      "a29784"
+    ],
+    "palette_file": "palettes/2026-12-14"
+  },
+  {
     "day": "2026-12-13",
     "image": "art/2026-12-13.png",
     "title": "Virgil's Tomb by Moonlight, with Silius Italicus Declaiming",

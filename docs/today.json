@@ -1,19 +1,19 @@
 {
-  "title": "Virgil's Tomb by Moonlight, with Silius Italicus Declaiming",
-  "artist": "Joseph Wright (Wright of Derby)",
-  "date": "1779",
-  "source": "https://www.metmuseum.org/art/collection/search/441769",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-13.png",
-  "caption": "Joseph Wright (Wright of Derby) — Virgil's Tomb by Moonlight, with Silius Italicus Declaiming (1779)",
+  "title": "The Shepherd's Song",
+  "artist": "Pierre Puvis de Chavannes",
+  "date": "1891",
+  "source": "https://www.metmuseum.org/art/collection/search/437344",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-14.png",
+  "caption": "Pierre Puvis de Chavannes — The Shepherd's Song (1891)",
   "palette": [
-    "130d07",
-    "241910",
-    "37261a",
-    "592e1c",
-    "615040",
-    "85705c",
-    "a48a71",
-    "baa38a"
+    "151411",
+    "4e534b",
+    "7a6c5b",
+    "6b7474",
+    "637c94",
+    "81888e",
+    "8f8779",
+    "a29784"
   ],
-  "palette_file": "palettes/2026-12-13"
+  "palette_file": "palettes/2026-12-14"
 }
