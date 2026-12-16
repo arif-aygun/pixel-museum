@@ -1,19 +1,19 @@
 {
-  "title": "The Shepherd's Song",
-  "artist": "Pierre Puvis de Chavannes",
-  "date": "1891",
-  "source": "https://www.metmuseum.org/art/collection/search/437344",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-14.png",
-  "caption": "Pierre Puvis de Chavannes — The Shepherd's Song (1891)",
+  "title": "Margaretha van Haexbergen (1614–1676)",
+  "artist": "Gerard ter Borch the Younger",
+  "date": "ca. 1666–67",
+  "source": "https://www.metmuseum.org/art/collection/search/459084",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-16.png",
+  "caption": "Gerard ter Borch the Younger — Margaretha van Haexbergen (1614–1676) (ca. 1666–67)",
   "palette": [
-    "151411",
-    "4e534b",
-    "7a6c5b",
-    "6b7474",
-    "637c94",
-    "81888e",
-    "8f8779",
-    "a29784"
+    "11100d",
+    "211e12",
+    "2a2514",
+    "4b2115",
+    "372e17",
+    "604d30",
+    "52544b",
+    "927655"
   ],
-  "palette_file": "palettes/2026-12-14"
+  "palette_file": "palettes/2026-12-16"
 }

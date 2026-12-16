@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-16",
+    "image": "art/2026-12-16.png",
+    "title": "Margaretha van Haexbergen (1614–1676)",
+    "artist": "Gerard ter Borch the Younger",
+    "date": "ca. 1666–67",
+    "source": "https://www.metmuseum.org/art/collection/search/459084",
+    "caption": "Gerard ter Borch the Younger — Margaretha van Haexbergen (1614–1676) (ca. 1666–67)",
+    "palette": [
+      "11100d",
+      "211e12",
+      "2a2514",
+      "4b2115",
+      "372e17",
+      "604d30",
+      "52544b",
+      "927655"
+    ],
+    "palette_file": "palettes/2026-12-16"
+  },
+  {
     "day": "2026-12-14",
     "image": "art/2026-12-14.png",
     "title": "The Shepherd's Song",
