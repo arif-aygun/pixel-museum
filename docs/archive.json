@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-17",
+    "image": "art/2026-12-17.png",
+    "title": "Self-Portrait with Two Pupils, Marie Gabrielle Capet (1761–1818) and Marie Marguerite Carraux de Rosemond (1765–1788)",
+    "artist": "Adélaïde Labille-Guiard",
+    "date": "1785",
+    "source": "https://www.metmuseum.org/art/collection/search/436840",
+    "caption": "Adélaïde Labille-Guiard — Self-Portrait with Two Pupils, Marie Gabrielle Capet (1761–1818) and Marie Marguerite Carraux de Rosemond (1765–1788) (1785)",
+    "palette": [
+      "1f1d13",
+      "342417",
+      "4b3322",
+      "434138",
+      "725136",
+      "646256",
+      "957758",
+      "868880"
+    ],
+    "palette_file": "palettes/2026-12-17"
+  },
+  {
     "day": "2026-12-16",
     "image": "art/2026-12-16.png",
     "title": "Margaretha van Haexbergen (1614–1676)",
