@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-19",
+    "image": "art/2026-12-19.png",
+    "title": "The Horse Fair",
+    "artist": "Rosa Bonheur",
+    "date": "1852–55",
+    "source": "https://www.metmuseum.org/art/collection/search/435702",
+    "caption": "Rosa Bonheur — The Horse Fair (1852–55)",
+    "palette": [
+      "221d19",
+      "322b20",
+      "49402d",
+      "745e40",
+      "646561",
+      "836331",
+      "84827c",
+      "bbae94"
+    ],
+    "palette_file": "palettes/2026-12-19"
+  },
+  {
     "day": "2026-12-18",
     "image": "art/2026-12-18.png",
     "title": "Joséphine-Éléonore-Marie-Pauline de Galard de Brassac de Béarn (1825–1860), Princesse de Broglie",

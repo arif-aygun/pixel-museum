@@ -1,19 +1,19 @@
 {
-  "title": "Joséphine-Éléonore-Marie-Pauline de Galard de Brassac de Béarn (1825–1860), Princesse de Broglie",
-  "artist": "Jean Auguste Dominique Ingres",
-  "date": "1851–53",
-  "source": "https://www.metmuseum.org/art/collection/search/459106",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-18.png",
-  "caption": "Jean Auguste Dominique Ingres — Joséphine-Éléonore-Marie-Pauline de Galard de Brassac de Béarn (1825–1860), Princesse de Broglie (1851–53)",
+  "title": "The Horse Fair",
+  "artist": "Rosa Bonheur",
+  "date": "1852–55",
+  "source": "https://www.metmuseum.org/art/collection/search/435702",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-19.png",
+  "caption": "Rosa Bonheur — The Horse Fair (1852–55)",
   "palette": [
-    "14181d",
-    "36332a",
-    "02415e",
-    "386875",
-    "8b7138",
-    "83745d",
-    "6f9895",
-    "ad9d80"
+    "221d19",
+    "322b20",
+    "49402d",
+    "745e40",
+    "646561",
+    "836331",
+    "84827c",
+    "bbae94"
   ],
-  "palette_file": "palettes/2026-12-18"
+  "palette_file": "palettes/2026-12-19"
 }
