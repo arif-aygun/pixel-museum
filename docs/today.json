@@ -1,19 +1,19 @@
 {
-  "title": "The Horse Fair",
-  "artist": "Rosa Bonheur",
-  "date": "1852–55",
-  "source": "https://www.metmuseum.org/art/collection/search/435702",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-19.png",
-  "caption": "Rosa Bonheur — The Horse Fair (1852–55)",
+  "title": "Irises",
+  "artist": "Vincent van Gogh",
+  "date": "1890",
+  "source": "https://www.metmuseum.org/art/collection/search/436528",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-20.png",
+  "caption": "Vincent van Gogh — Irises (1890)",
   "palette": [
-    "221d19",
-    "322b20",
-    "49402d",
-    "745e40",
-    "646561",
-    "836331",
-    "84827c",
-    "bbae94"
+    "425466",
+    "4b6c8c",
+    "637572",
+    "698196",
+    "738c7b",
+    "a1a5a1",
+    "7bb290",
+    "dbd5ce"
   ],
-  "palette_file": "palettes/2026-12-19"
+  "palette_file": "palettes/2026-12-20"
 }
