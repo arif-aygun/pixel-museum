@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-21",
+    "image": "art/2026-12-21.png",
+    "title": "Royal processions, ceremonies and entertainments",
+    "artist": "Court of King Mindon or Thibaw, or associated workshops",
+    "date": "1870s–1880s",
+    "source": "https://www.metmuseum.org/art/collection/search/744940",
+    "caption": "Court of King Mindon or Thibaw, or associated workshops — Royal processions, ceremonies and entertainments (1870s–1880s)",
+    "palette": [
+      "131211",
+      "636943",
+      "b6614d",
+      "978a4a",
+      "bc8c63",
+      "ada936",
+      "dfa926",
+      "c5c9bf"
+    ],
+    "palette_file": "palettes/2026-12-21"
+  },
+  {
     "day": "2026-12-20",
     "image": "art/2026-12-20.png",
     "title": "Irises",
