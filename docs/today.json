@@ -1,19 +1,19 @@
 {
-  "title": "The Buddha Amitayus Attended by Bodhisattvas",
-  "artist": "Unknown",
-  "date": "11th or early 12th century",
-  "source": "https://www.metmuseum.org/art/collection/search/37813",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-22.png",
-  "caption": "Unknown — The Buddha Amitayus Attended by Bodhisattvas (11th or early 12th century)",
+  "title": "The Musicians",
+  "artist": "Caravaggio (Michelangelo Merisi)",
+  "date": "1597",
+  "source": "https://www.metmuseum.org/art/collection/search/435844",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-23.png",
+  "caption": "Caravaggio (Michelangelo Merisi) — The Musicians (1597)",
   "palette": [
-    "504232",
-    "7e3a32",
-    "73624f",
-    "8f5947",
-    "967359",
-    "b29676",
-    "d0c2ab",
-    "fefefd"
+    "1c1207",
+    "3b100e",
+    "331f0b",
+    "4c3c29",
+    "613f1e",
+    "775b42",
+    "676154",
+    "96836b"
   ],
-  "palette_file": "palettes/2026-12-22"
+  "palette_file": "palettes/2026-12-23"
 }
