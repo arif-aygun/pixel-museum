@@ -1,19 +1,19 @@
 {
-  "title": "The Musicians",
-  "artist": "Caravaggio (Michelangelo Merisi)",
-  "date": "1597",
-  "source": "https://www.metmuseum.org/art/collection/search/435844",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-23.png",
-  "caption": "Caravaggio (Michelangelo Merisi) — The Musicians (1597)",
+  "title": "Evening bell from mist-shrouded temple (left); Autumn moon over Lake Dongting (right)",
+  "artist": "An Gyeon",
+  "date": "ca. 1450–1500",
+  "source": "https://www.metmuseum.org/art/collection/search/50897",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-24.png",
+  "caption": "An Gyeon — Evening bell from mist-shrouded temple (left); Autumn moon over Lake Dongting (right) (ca. 1450–1500)",
   "palette": [
-    "1c1207",
-    "3b100e",
-    "331f0b",
-    "4c3c29",
-    "613f1e",
-    "775b42",
-    "676154",
-    "96836b"
+    "0b090a",
+    "4f4334",
+    "604f39",
+    "776c5a",
+    "958d67",
+    "aca57a",
+    "b9a98e",
+    "c4b399"
   ],
-  "palette_file": "palettes/2026-12-23"
+  "palette_file": "palettes/2026-12-24"
 }

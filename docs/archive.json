@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-24",
+    "image": "art/2026-12-24.png",
+    "title": "Evening bell from mist-shrouded temple (left); Autumn moon over Lake Dongting (right)",
+    "artist": "An Gyeon",
+    "date": "ca. 1450–1500",
+    "source": "https://www.metmuseum.org/art/collection/search/50897",
+    "caption": "An Gyeon — Evening bell from mist-shrouded temple (left); Autumn moon over Lake Dongting (right) (ca. 1450–1500)",
+    "palette": [
+      "0b090a",
+      "4f4334",
+      "604f39",
+      "776c5a",
+      "958d67",
+      "aca57a",
+      "b9a98e",
+      "c4b399"
+    ],
+    "palette_file": "palettes/2026-12-24"
+  },
+  {
     "day": "2026-12-23",
     "image": "art/2026-12-23.png",
     "title": "The Musicians",
