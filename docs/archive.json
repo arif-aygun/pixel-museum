@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-25",
+    "image": "art/2026-12-25.png",
+    "title": "Wall painting: Perseus and Andromeda in landscape, from the imperial villa at Boscotrecase",
+    "artist": "Unknown",
+    "date": "last decade of the 1st century BCE",
+    "source": "https://www.metmuseum.org/art/collection/search/250945",
+    "caption": "Unknown — Wall painting: Perseus and Andromeda in landscape, from the imperial villa at Boscotrecase (last decade of the 1st century BCE)",
+    "palette": [
+      "322d2a",
+      "4d493b",
+      "5b493e",
+      "49554e",
+      "525a4d",
+      "5d5946",
+      "745b49",
+      "838570"
+    ],
+    "palette_file": "palettes/2026-12-25"
+  },
+  {
     "day": "2026-12-24",
     "image": "art/2026-12-24.png",
     "title": "Evening bell from mist-shrouded temple (left); Autumn moon over Lake Dongting (right)",

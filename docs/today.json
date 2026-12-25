@@ -1,19 +1,19 @@
 {
-  "title": "Evening bell from mist-shrouded temple (left); Autumn moon over Lake Dongting (right)",
-  "artist": "An Gyeon",
-  "date": "ca. 1450–1500",
-  "source": "https://www.metmuseum.org/art/collection/search/50897",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-24.png",
-  "caption": "An Gyeon — Evening bell from mist-shrouded temple (left); Autumn moon over Lake Dongting (right) (ca. 1450–1500)",
+  "title": "Wall painting: Perseus and Andromeda in landscape, from the imperial villa at Boscotrecase",
+  "artist": "Unknown",
+  "date": "last decade of the 1st century BCE",
+  "source": "https://www.metmuseum.org/art/collection/search/250945",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-25.png",
+  "caption": "Unknown — Wall painting: Perseus and Andromeda in landscape, from the imperial villa at Boscotrecase (last decade of the 1st century BCE)",
   "palette": [
-    "0b090a",
-    "4f4334",
-    "604f39",
-    "776c5a",
-    "958d67",
-    "aca57a",
-    "b9a98e",
-    "c4b399"
+    "322d2a",
+    "4d493b",
+    "5b493e",
+    "49554e",
+    "525a4d",
+    "5d5946",
+    "745b49",
+    "838570"
   ],
-  "palette_file": "palettes/2026-12-24"
+  "palette_file": "palettes/2026-12-25"
 }
