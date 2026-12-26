@@ -1,19 +1,19 @@
 {
-  "title": "Wall painting: Perseus and Andromeda in landscape, from the imperial villa at Boscotrecase",
-  "artist": "Unknown",
-  "date": "last decade of the 1st century BCE",
-  "source": "https://www.metmuseum.org/art/collection/search/250945",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-25.png",
-  "caption": "Unknown — Wall painting: Perseus and Andromeda in landscape, from the imperial villa at Boscotrecase (last decade of the 1st century BCE)",
+  "title": "Christ Carrying the Cross, with the Crucifixion; The Resurrection, with the Pilgrims of Emmaus",
+  "artist": "Gerard David",
+  "date": "ca. 1510",
+  "source": "https://www.metmuseum.org/art/collection/search/459061",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-26.png",
+  "caption": "Gerard David — Christ Carrying the Cross, with the Crucifixion; The Resurrection, with the Pilgrims of Emmaus (ca. 1510)",
   "palette": [
-    "322d2a",
-    "4d493b",
-    "5b493e",
-    "49554e",
-    "525a4d",
-    "5d5946",
-    "745b49",
-    "838570"
+    "171514",
+    "3d2115",
+    "2c2d25",
+    "811d13",
+    "564f12",
+    "6d4925",
+    "5b523e",
+    "a0977a"
   ],
-  "palette_file": "palettes/2026-12-25"
+  "palette_file": "palettes/2026-12-26"
 }
