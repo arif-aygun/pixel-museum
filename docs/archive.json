@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-27",
+    "image": "art/2026-12-27.png",
+    "title": "The Creation of the World and the Expulsion from Paradise",
+    "artist": "Giovanni di Paolo (Giovanni di Paolo di Grazia)",
+    "date": "1445",
+    "source": "https://www.metmuseum.org/art/collection/search/458971",
+    "caption": "Giovanni di Paolo (Giovanni di Paolo di Grazia) — The Creation of the World and the Expulsion from Paradise (1445)",
+    "palette": [
+      "050403",
+      "403828",
+      "384752",
+      "2d5470",
+      "795f3f",
+      "677675",
+      "918d75",
+      "a88958"
+    ],
+    "palette_file": "palettes/2026-12-27"
+  },
+  {
     "day": "2026-12-26",
     "image": "art/2026-12-26.png",
     "title": "Christ Carrying the Cross, with the Crucifixion; The Resurrection, with the Pilgrims of Emmaus",
