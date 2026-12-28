@@ -1,19 +1,19 @@
 {
-  "title": "The Creation of the World and the Expulsion from Paradise",
-  "artist": "Giovanni di Paolo (Giovanni di Paolo di Grazia)",
-  "date": "1445",
-  "source": "https://www.metmuseum.org/art/collection/search/458971",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-27.png",
-  "caption": "Giovanni di Paolo (Giovanni di Paolo di Grazia) — The Creation of the World and the Expulsion from Paradise (1445)",
+  "title": "Lucas van Uffel (died 1637)",
+  "artist": "Anthony van Dyck",
+  "date": "ca. 1622",
+  "source": "https://www.metmuseum.org/art/collection/search/436253",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-28.png",
+  "caption": "Anthony van Dyck — Lucas van Uffel (died 1637) (ca. 1622)",
   "palette": [
-    "050403",
-    "403828",
-    "384752",
-    "2d5470",
-    "795f3f",
-    "677675",
-    "918d75",
-    "a88958"
+    "000000",
+    "191514",
+    "29201a",
+    "36261b",
+    "4c3624",
+    "584734",
+    "7b583c",
+    "9d8b6a"
   ],
-  "palette_file": "palettes/2026-12-27"
+  "palette_file": "palettes/2026-12-28"
 }

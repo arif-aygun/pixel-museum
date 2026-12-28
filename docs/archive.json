@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-28",
+    "image": "art/2026-12-28.png",
+    "title": "Lucas van Uffel (died 1637)",
+    "artist": "Anthony van Dyck",
+    "date": "ca. 1622",
+    "source": "https://www.metmuseum.org/art/collection/search/436253",
+    "caption": "Anthony van Dyck — Lucas van Uffel (died 1637) (ca. 1622)",
+    "palette": [
+      "000000",
+      "191514",
+      "29201a",
+      "36261b",
+      "4c3624",
+      "584734",
+      "7b583c",
+      "9d8b6a"
+    ],
+    "palette_file": "palettes/2026-12-28"
+  },
+  {
     "day": "2026-12-27",
     "image": "art/2026-12-27.png",
     "title": "The Creation of the World and the Expulsion from Paradise",
