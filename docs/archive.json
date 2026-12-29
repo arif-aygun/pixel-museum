@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-29",
+    "image": "art/2026-12-29.png",
+    "title": "Broken Eggs",
+    "artist": "Jean-Baptiste Greuze",
+    "date": "1756",
+    "source": "https://www.metmuseum.org/art/collection/search/436579",
+    "caption": "Jean-Baptiste Greuze — Broken Eggs (1756)",
+    "palette": [
+      "281d10",
+      "3d2b19",
+      "3d382e",
+      "4d3b23",
+      "64553a",
+      "7d4c2e",
+      "83724e",
+      "99906d"
+    ],
+    "palette_file": "palettes/2026-12-29"
+  },
+  {
     "day": "2026-12-28",
     "image": "art/2026-12-28.png",
     "title": "Lucas van Uffel (died 1637)",

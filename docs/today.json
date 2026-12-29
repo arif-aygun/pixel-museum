@@ -1,19 +1,19 @@
 {
-  "title": "Lucas van Uffel (died 1637)",
-  "artist": "Anthony van Dyck",
-  "date": "ca. 1622",
-  "source": "https://www.metmuseum.org/art/collection/search/436253",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-28.png",
-  "caption": "Anthony van Dyck — Lucas van Uffel (died 1637) (ca. 1622)",
+  "title": "Broken Eggs",
+  "artist": "Jean-Baptiste Greuze",
+  "date": "1756",
+  "source": "https://www.metmuseum.org/art/collection/search/436579",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-29.png",
+  "caption": "Jean-Baptiste Greuze — Broken Eggs (1756)",
   "palette": [
-    "000000",
-    "191514",
-    "29201a",
-    "36261b",
-    "4c3624",
-    "584734",
-    "7b583c",
-    "9d8b6a"
+    "281d10",
+    "3d2b19",
+    "3d382e",
+    "4d3b23",
+    "64553a",
+    "7d4c2e",
+    "83724e",
+    "99906d"
   ],
-  "palette_file": "palettes/2026-12-28"
+  "palette_file": "palettes/2026-12-29"
 }
