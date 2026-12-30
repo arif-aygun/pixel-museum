@@ -1,19 +1,19 @@
 {
-  "title": "Broken Eggs",
-  "artist": "Jean-Baptiste Greuze",
-  "date": "1756",
-  "source": "https://www.metmuseum.org/art/collection/search/436579",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-29.png",
-  "caption": "Jean-Baptiste Greuze — Broken Eggs (1756)",
+  "title": "Shiva and Parvati Playing Chaupar: Folio from a Rasamanjari Series",
+  "artist": "Devidasa of Nurpur",
+  "date": "dated 1694–95",
+  "source": "https://www.metmuseum.org/art/collection/search/37942",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-30.png",
+  "caption": "Devidasa of Nurpur — Shiva and Parvati Playing Chaupar: Folio from a Rasamanjari Series (dated 1694–95)",
   "palette": [
-    "281d10",
-    "3d2b19",
-    "3d382e",
-    "4d3b23",
-    "64553a",
-    "7d4c2e",
-    "83724e",
-    "99906d"
+    "22261f",
+    "604e29",
+    "7b4738",
+    "944a31",
+    "a68e61",
+    "d18f03",
+    "c39e4b",
+    "b1aba0"
   ],
-  "palette_file": "palettes/2026-12-29"
+  "palette_file": "palettes/2026-12-30"
 }
