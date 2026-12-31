@@ -1,5 +1,25 @@
 [
   {
+    "day": "2026-12-31",
+    "image": "art/2026-12-31.png",
+    "title": "Venus and Adonis",
+    "artist": "Titian (Tiziano Vecellio)",
+    "date": "1550s",
+    "source": "https://www.metmuseum.org/art/collection/search/437826",
+    "caption": "Titian (Tiziano Vecellio) — Venus and Adonis (1550s)",
+    "palette": [
+      "130d08",
+      "271c13",
+      "3d2817",
+      "403c2c",
+      "533b23",
+      "3c4843",
+      "745433",
+      "a68459"
+    ],
+    "palette_file": "palettes/2026-12-31"
+  },
+  {
     "day": "2026-12-30",
     "image": "art/2026-12-30.png",
     "title": "Shiva and Parvati Playing Chaupar: Folio from a Rasamanjari Series",
