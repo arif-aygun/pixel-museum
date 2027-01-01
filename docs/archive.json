@@ -1,5 +1,25 @@
 [
   {
+    "day": "2027-01-01",
+    "image": "art/2027-01-01.png",
+    "title": "Ia Orana Maria (Hail Mary)",
+    "artist": "Paul Gauguin",
+    "date": "1891",
+    "source": "https://www.metmuseum.org/art/collection/search/438821",
+    "caption": "Paul Gauguin — Ia Orana Maria (Hail Mary) (1891)",
+    "palette": [
+      "3a5342",
+      "485b64",
+      "727052",
+      "a85d41",
+      "737a79",
+      "958152",
+      "a39c8d",
+      "b2a36c"
+    ],
+    "palette_file": "palettes/2027-01-01"
+  },
+  {
     "day": "2026-12-31",
     "image": "art/2026-12-31.png",
     "title": "Venus and Adonis",

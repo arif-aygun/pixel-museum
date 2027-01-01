@@ -1,19 +1,19 @@
 {
-  "title": "Venus and Adonis",
-  "artist": "Titian (Tiziano Vecellio)",
-  "date": "1550s",
-  "source": "https://www.metmuseum.org/art/collection/search/437826",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2026-12-31.png",
-  "caption": "Titian (Tiziano Vecellio) — Venus and Adonis (1550s)",
+  "title": "Ia Orana Maria (Hail Mary)",
+  "artist": "Paul Gauguin",
+  "date": "1891",
+  "source": "https://www.metmuseum.org/art/collection/search/438821",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2027-01-01.png",
+  "caption": "Paul Gauguin — Ia Orana Maria (Hail Mary) (1891)",
   "palette": [
-    "130d08",
-    "271c13",
-    "3d2817",
-    "403c2c",
-    "533b23",
-    "3c4843",
-    "745433",
-    "a68459"
+    "3a5342",
+    "485b64",
+    "727052",
+    "a85d41",
+    "737a79",
+    "958152",
+    "a39c8d",
+    "b2a36c"
   ],
-  "palette_file": "palettes/2026-12-31"
+  "palette_file": "palettes/2027-01-01"
 }
