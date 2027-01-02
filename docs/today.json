@@ -1,19 +1,19 @@
 {
-  "title": "Ia Orana Maria (Hail Mary)",
-  "artist": "Paul Gauguin",
-  "date": "1891",
-  "source": "https://www.metmuseum.org/art/collection/search/438821",
-  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2027-01-01.png",
-  "caption": "Paul Gauguin — Ia Orana Maria (Hail Mary) (1891)",
+  "title": "The Jabach Family",
+  "artist": "Charles Le Brun",
+  "date": "ca. 1660",
+  "source": "https://www.metmuseum.org/art/collection/search/626692",
+  "image_url": "https://arif-aygun.github.io/pixel-museum/art/2027-01-02.png",
+  "caption": "Charles Le Brun — The Jabach Family (ca. 1660)",
   "palette": [
-    "3a5342",
-    "485b64",
-    "727052",
-    "a85d41",
-    "737a79",
-    "958152",
-    "a39c8d",
-    "b2a36c"
+    "221d17",
+    "342a20",
+    "53321f",
+    "4a392b",
+    "763722",
+    "58544c",
+    "70533c",
+    "977f6b"
   ],
-  "palette_file": "palettes/2027-01-01"
+  "palette_file": "palettes/2027-01-02"
 }
